@@ -1,16 +1,16 @@
 {
-  "version": "3.13.0",
+  "version": "3.14.0",
   "description": "easyPLAY — multi-platform open-source cinema media player, Stremio/Nuvio addon engine and IPTV.",
   "homepage": "https://mjyoke1111.github.io/EasyPlay/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mjyoke1111/EasyPlay/releases/download/v3.13.0/easyPLAY-3.13.0-win-x64-portable.exe",
-      "hash": "f80869ba37f249930a47d2ec3511a8f0d4bb17c8c8e2b75d50e53f7653b5d4e5",
-      "bin": "easyPLAY-3.13.0-win-x64-portable.exe",
+      "url": "https://github.com/mjyoke1111/EasyPlay/releases/download/v3.14.0/easyPLAY-3.14.0-win-x64-portable.exe",
+      "hash": "9a4bcc90cfe056730f054b7759fae752d71a2b1b9d2a5cadbfb0e34a52121d34",
+      "bin": "easyPLAY-3.14.0-win-x64-portable.exe",
       "shortcuts": [
         [
-          "easyPLAY-3.13.0-win-x64-portable.exe",
+          "easyPLAY-3.14.0-win-x64-portable.exe",
           "easyPLAY"
         ]
       ]
